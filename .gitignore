@@ -1,0 +1,10 @@
+/target
+Cargo.lock
+.DS_Store
+Thumbs.db
+*.ai
+*.eps
+*.pdf
+*.svg
+*.png
+*.jpg
